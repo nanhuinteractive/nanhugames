@@ -1155,14 +1155,14 @@ footer button:hover:after{scale:1}
     const c=d.querySelector('body>canvas')
     if(on)c?.dispatchEvent(new w.PointerEvent('pointerdown',{button:0,bubbles:true}))
     else w.dispatchEvent(new w.PointerEvent('pointerup',{button:0}))
-   }else w.dispatchEvent(new w.KeyboardEvent(on?'keydown':'keyup',{code,bubbles:true,cancelable:true}))
+   }else d.body.dispatchEvent(new w.KeyboardEvent(on?'keydown':'keyup',{code,bubbles:true,cancelable:true}))
   }
   function add(row,name,code){
    const b=d.createElement('button')
    b.textContent=name;b.dataset.code=code;row.append(b)
    if(name==='Fire')b.className='fire'
   }
-  for(const [name,code] of [['More','menu'],['Pause','KeyP'],['Use',iron?'KeyF':'KeyE'],['Load','KeyR'],['Fire',iron?'KeyJ':'Fire']])add(pad,name,code)
+  for(const [name,code] of [['More','menu'],['Pause','KeyP'],['Use',iron?'KeyF':'KeyE'],['Reload','KeyR'],['Fire',iron?'KeyJ':'Fire']])add(pad,name,code)
   for(const [name,code] of Object.entries({Run:'ShiftLeft',Jump:'Space',Heal:iron?'KeyH':'KeyQ',Throw:'KeyG',1:'Digit1',2:'Digit2',...(iron?{Aim:'KeyK',Duck:'KeyC',Prone:'KeyZ'}:{3:'Digit3',4:'Digit4',5:'Digit5',Pack:'Tab',Light:'KeyF',Drink:'KeyT',Build:'KeyB'})}))add(extra,name,code)
   const inputs=new Map()
   function update(e,p){
@@ -1213,7 +1213,7 @@ footer button:hover:after{scale:1}
   const observer=new w.MutationObserver(sync)
   observer.observe(hud,{attributes:true,attributeFilter:['class','hidden']})
   observer.observe(d.body,{attributes:true,attributeFilter:['class']})
-  w.addEventListener('blur',clear);w.addEventListener('resize',clear)
+  w.addEventListener('pagehide',clear);w.addEventListener('blur',clear);w.addEventListener('resize',clear)
   d.addEventListener('visibilitychange',clear);sync()
  }
  document.addEventListener('load',e=>{if(e.target instanceof HTMLIFrameElement)install(e.target)},true)
