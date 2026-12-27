@@ -1169,6 +1169,51 @@ footer button:hover:after{scale:1}
   .sd-ready .sd-content{gap:2.4cqw}
 }
 
+
+/* Keep all five actions under the bridge and within tapping distance. */
+.shadow-pad{inset:auto 1.6% 2% 1.6%;height:max(44px,14.3%);display:grid;grid-template-columns:1fr 1.05fr .82fr 1.18fr 1.18fr;gap:1cqw}
+.shadow-pad button[class]{position:relative;inset:auto;width:100%;height:100%;min-width:0;font-size:clamp(10px,2.03cqw,28px);gap:.55cqw}
+.shadow-pad .sd-attack{--tint:#a3450b;--edge:#ffda72;--glow:#ff86253b}
+.shadow-pad .sd-guard{--tint:#066c5a;--edge:#7affda;--glow:#39ebbd3b}
+.sd-attack i{background:linear-gradient(to right,var(--edge) var(--attack,100%),#ffffff3b var(--attack,100%));box-shadow:none}
+.sd-guard i{background:linear-gradient(to right,var(--edge) var(--guard,100%),#ffffff3b var(--guard,100%));box-shadow:none}
+@container (max-width:540px){
+  .shadow-pad{bottom:0}
+  .shadow-pad button[class]{flex-direction:column;line-height:1;padding:0 0 5px;gap:2px}
+  .shadow-pad kbd{display:none}
+  .shadow-pad svg{height:16px;width:16px}
+  .shadow-pad i{bottom:6%;height:5%}
+}
+.sd-combat-tip{color:#ffe6c5;font-size:clamp(10px,1.98cqw,28px);margin:0 0 -2.7cqw;font-weight:850;text-shadow:0 2px 4px #180411}
+@media (pointer:coarse){.sd-combat-tip{display:none}}
+.field-surface{container-type:inline-size}
+.field-menu,.field-pad{position:absolute;inset:0;user-select:none;-webkit-user-select:none}
+.field-menu{display:grid;place-items:center;background:#090b20bd;color:#fffcf4;overflow:hidden}
+.field-ready{place-items:center start}
+.field-menu img,.field-ready:after{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.field-ready:after{content:"";background:linear-gradient(90deg,#0a0c20f5,#0e1027bb 38%,transparent 80%)}
+.field-menu>div{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;text-align:center;gap:1.7cqw;width:62%}
+.field-ready>div{width:56%}
+.field-menu strong{font-size:8.35cqw;font-weight:1000;line-height:.93;letter-spacing:-.055em;text-transform:uppercase;text-shadow:0 .45cqw #291744,0 1cqw 2.5cqw #0e092b;transform:skew(-8deg);max-width:98%;text-wrap:balance}
+.field-ready strong{max-width:49cqw}
+.field-menu b{font-size:5cqw;color:var(--arc)}
+.field-menu p{font-size:clamp(11px,2.3cqw,34px);font-weight:750;line-height:1.2;margin:.8cqw 0;text-wrap:balance;width:89%;text-shadow:0 2px 3px #0c0a18}
+.field-menu small{font-size:1.72cqw;font-weight:750;white-space:pre;color:#fffbdf}
+.field-menu button,.field-pad button{display:flex;align-items:center;justify-content:center;gap:.8cqw;font-weight:1000;letter-spacing:-.03em;text-transform:uppercase;min-height:44px;-webkit-tap-highlight-color:transparent;touch-action:none!important}
+.field-menu button{background:var(--arc);font-size:clamp(14px,2.8cqw,37px);color:#141728;border-radius:1.5cqw;padding:1.4cqw 3.9cqw;box-shadow:0 .52cqw #0e1232,0 .3cqw 2cqw #0005;transform:skew(-7deg)}
+.field-menu button:hover{filter:brightness(1.1)}
+.field-menu button:focus-visible{outline:2px solid white;outline-offset:2px}
+.field-menu svg,.field-pad svg{width:1.12em;height:1.12em;stroke-width:3}
+.field-pad{pointer-events:none;display:flex;align-items:flex-end;justify-content:space-between;padding:1.6cqw}
+.field-pad button{pointer-events:auto;background:linear-gradient(170deg,#252e44ea,#0b132ae6);border:1.5px solid #ffffffb0;color:white;font-size:clamp(11px,2.45cqw,30px);height:7cqw;min-width:18cqw;border-radius:1.5cqw;padding:0 1.2cqw;box-shadow:0 .35cqw #0c122f55}
+.field-pad button+button{color:#94f6ff;border-color:#89f5ff}
+.field-pad button:active,.field-menu button:active{filter:brightness(1.4);transform:scale(.95)}
+@container (max-width:560px){
+  .field-menu small{display:none}
+  .field-menu>div{gap:1.9cqw}
+  .field-pad button{gap:.9cqw;min-width:21cqw}
+}
+@media(pointer:coarse){.field-menu small{display:none}}
 </style></head><body><script>// Install controls only in the two built-in, same-origin first-person games.
 ;(()=>{
  const selector='.stage[data-edition="dead-zone"] iframe,.stage[data-edition="operation-iron-front"] iframe'
