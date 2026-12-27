@@ -1214,6 +1214,25 @@ footer button:hover:after{scale:1}
   .field-pad button{gap:.9cqw;min-width:21cqw}
 }
 @media(pointer:coarse){.field-menu small{display:none}}
+
+.star-actions{justify-content:flex-end}
+.star-actions button{border-color:#89f5ff;color:#a3faff}
+.grid-surface canvas{cursor:pointer}
+.grid-actions{padding:4cqw}
+@media(max-width:760px) and (orientation:portrait){
+  .stage .surface.grid-surface,.stage:is(.expanded,:fullscreen) .surface.grid-surface{
+    aspect-ratio:440/560;max-width:calc((100dvh - 122px)*440/560)
+  }
+  .grid-actions{padding:2cqw 6cqw}
+  .grid-actions button{min-width:36cqw;font-size:clamp(13px,4cqw,21px);height:12cqw}
+  .grid-surface .field-menu>div{width:100%;gap:5cqw}
+  .grid-surface .field-menu strong{font-size:14cqw;max-width:89%}
+  .grid-surface .field-menu p{font-size:4.5cqw}
+  .grid-surface .field-menu button{font-size:5cqw;padding:3cqw 7cqw}
+  .grid-surface .field-menu b{font-size:9cqw}
+  .grid-surface .field-menu small{display:none}
+  .grid-surface .field-ready:after{background:linear-gradient(#0d0b2338,#100b29c9 45%,#0c1226a1)}
+}
 </style></head><body><script>// Install controls only in the two built-in, same-origin first-person games.
 ;(()=>{
  const selector='.stage[data-edition="dead-zone"] iframe,.stage[data-edition="operation-iron-front"] iframe'
