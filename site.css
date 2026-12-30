@@ -636,6 +636,27 @@ form .text-btn,.studio-list .text-btn{margin:0 auto}
 .detail-directory{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;padding:24px}.detail-directory a{padding:10px;border:1px solid var(--line);border-radius:9px}
 @media(max-width:760px){.detail-header{padding:14px 16px}.detail-main{padding:16px 12px 30px}.detail-hero{grid-template-columns:1fr;gap:20px;padding:12px}.detail-copy{padding:4px 8px}.detail-guide,.detail-related{padding:16px}.detail-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.detail-grid strong{font-size:14px}.detail-play{min-height:48px}}
 
+/* Shared branded headers, discovery links and lightweight category pages. */
+.detail-header .detail-brand{width:180px;max-width:55%;flex-shrink:1}
+.detail-footer{display:flex;justify-content:space-between;align-items:flex-start;gap:24px;padding:28px 0 12px;flex-wrap:wrap}
+.detail-footer-brand{display:grid;gap:8px}
+.detail-footer-brand .brand{width:180px}
+.detail-footer .category-links{margin-top:12px}
+.category-links{display:flex;flex-direction:row;flex-wrap:wrap;gap:8px}
+.category-links a{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:44px;padding:9px 15px;border:1px solid var(--line);border-radius:10px;background:var(--panel);color:#dfd7f0;font-size:14px;font-weight:650}
+.category-links a:hover,.category-links a[aria-current="page"]{border-color:#a681ff;background:#35264f;color:white}
+.portal-categories{margin:20px 0 26px}
+.category-intro{padding:clamp(18px,3vw,32px);border:1px solid var(--line);border-radius:18px;background:radial-gradient(ellipse at 90% 0%,#392760 0%,transparent 66%),var(--panel);margin-bottom:30px}
+.category-intro h1{font-size:clamp(28px,4vw,44px);letter-spacing:-.8px}
+.category-intro p{color:#c8c8d6;line-height:1.6;max-width:75ch;margin:12px 0 22px}
+.category-main h2{font-size:22px;display:flex;flex-wrap:wrap;gap:12px;margin:0 0 16px}
+.category-main h2 span{font-size:14px;color:var(--muted);font-weight:500}
+.category-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+.category-grid a:hover{border-color:#a681ff;background:#212237}
+.category-grid strong{overflow-wrap:anywhere}
+@media(max-width:1000px){.category-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:760px){.category-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.category-links a{padding:8px 12px}.portal-categories{margin:14px 0 20px}.detail-footer{margin-top:28px}}
+
 /* Motion belongs to the arcade shell. Game timing stays in the game engines. */
 .arcade{
   --ease-out:cubic-bezier(.2,.75,.2,1);

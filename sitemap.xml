@@ -1,6 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://nanhuinteractive.github.io/nanhugames/</loc></url>
+  <url><loc>https://nanhuinteractive.github.io/nanhugames/categories/action/</loc></url>
+  <url><loc>https://nanhuinteractive.github.io/nanhugames/categories/adventure/</loc></url>
+  <url><loc>https://nanhuinteractive.github.io/nanhugames/categories/arcade/</loc></url>
+  <url><loc>https://nanhuinteractive.github.io/nanhugames/categories/racing/</loc></url>
+  <url><loc>https://nanhuinteractive.github.io/nanhugames/categories/puzzle/</loc></url>
+  <url><loc>https://nanhuinteractive.github.io/nanhugames/categories/sports/</loc></url>
+  <url><loc>https://nanhuinteractive.github.io/nanhugames/categories/strategy/</loc></url>
   <url><loc>https://nanhuinteractive.github.io/nanhugames/games/shadow-dash/</loc></url>
   <url><loc>https://nanhuinteractive.github.io/nanhugames/games/turbo-rally/</loc></url>
   <url><loc>https://nanhuinteractive.github.io/nanhugames/games/skybound/</loc></url>
