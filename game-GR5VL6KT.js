@@ -1,0 +1,1 @@
+var o=new Map;function c(e){return"./"+e.slice(1).replaceAll("/","-")}var i;function l(e){if(i?.id!==e){let t=document.getElementById("page:"+e)?.textContent;if(!t)throw new Error("Missing embedded game "+e);i={id:e,html:JSON.parse(t)}}return i.html}export{c as a,l as b};
