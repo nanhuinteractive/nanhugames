@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nanhuinteractive.github.io/nanhugames/sitemap.xml
