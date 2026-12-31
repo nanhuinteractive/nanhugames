@@ -1357,7 +1357,9 @@ footer button:hover:after{scale:1}
 .invitation>div{display:flex;gap:13px;margin-top:18px}
 .invitation button{font-size:clamp(14px,1.25cqw,21px);min-height:clamp(46px,3.8cqw,64px);padding-inline:clamp(14px,2cqw,34px)}
 .dust{position:absolute;inset:0 0 0 35%;pointer-events:none;background:radial-gradient(circle at 12% 24%,#fff 1px,transparent 3px),radial-gradient(circle at 43% 49%,#fff 1px,transparent 2px);background-size:173px 157px,121px 134px;opacity:.56}
-.galaxy[data-motion=on][data-hold=no] .adventure[data-visible=true] .islands{animation:drift-art 7s ease-in-out infinite alternate}
+.hero-toggle{position:absolute;z-index:2;top:8px;right:8px;display:grid;place-items:center;width:44px;height:44px;border-radius:50%;color:white;background:#100b35b8;border:1px solid #ffffff78}
+.hero-toggle:hover{background:#49218f}
+.adventure:has(.hero-toggle[aria-label="Play hero video"]) .dust{animation-play-state:paused!important}
 .galaxy[data-motion=on][data-hold=no] .adventure[data-visible=true] .dust{animation:drift-art 3s ease-in-out infinite alternate-reverse}
 @keyframes drift-art{to{transform:scale(1.025) translateY(-.8%)}}
 .benefits{position:relative;display:grid;grid-template-columns:1.15fr 1fr 1fr 1fr;align-items:center;padding:13px 0;border:2px solid transparent;border-radius:29px;margin-top:-3px;background:linear-gradient(110deg,#311651,#21133f 52%,#083253) padding-box,linear-gradient(110deg,#9254f6,#f38aff,#39dcff) border-box;box-shadow:0 0 27px #972dff52,inset 0 0 22px #6832d254}
